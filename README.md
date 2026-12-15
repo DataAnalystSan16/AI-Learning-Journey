@@ -16,7 +16,7 @@ This repository documents daily learning exercises, practical projects and the a
 
 Earlier daily learning notes are available in the repository file list.
 
-## Featured project: Retail Store Performance & Sales Intelligence
+## Featured project: AI-Assisted Retail Store Performance & Sales Intelligence
 
 An end-to-end retail analytics project using a relational MySQL database and Power BI to explore sales performance across Bengaluru, Chennai and Hyderabad.
 
