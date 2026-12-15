@@ -8,11 +8,11 @@ This repository documents daily learning exercises, practical projects and the a
 
 | Day | Topic | Documentation |
 |---|---|---|
-| 12 | Retail project planning and database design | [Day 12](Day-12-AI-Assisted-Retail-Store-Performance-Sales-Intelligence.md) |
-| 13 | SQL JOINs and aggregations | [Day 13](Day-13-AI-Assisted-SQL-JOINs-and-Aggregations.md) |
-| 14 | SQL business analysis | [Day 14](Day-14-AI-Assisted-SQL-Business-Analysis.md) |
-| 15 | Retail dashboard development milestone | [Day 15](Day-15-Retail-Store-Performance-Intelligence.md) |
-| 16 | Retail project completion and GitHub documentation | [Day 16](Day-16-AI-Assisted-Retail-Project-Completion.md) |
+| 12 | AI-Assisted Retail Project Planning & Database Design | [Day 12](Day-12-AI-Assisted-Retail-Store-Performance-Sales-Intelligence.md) |
+| 13 | AI-Assisted SQL JOINs & Aggregations | [Day 13](Day-13-AI-Assisted-SQL-JOINs-and-Aggregations.md) |
+| 14 | AI-Assisted SQL Business Analysis | [Day 14](Day-14-AI-Assisted-SQL-Business-Analysis.md) |
+| 15 | AI-Assisted Retail Dashboard Development | [Day 15](Day-15-Retail-Store-Performance-Intelligence.md) |
+| 16 | AI-Assisted Retail Project Completion & GitHub Documentation | [Day 16](Day-16-AI-Assisted-Retail-Project-Completion.md) |
 
 Earlier daily learning notes are available in the repository file list.
 
